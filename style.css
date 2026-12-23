@@ -1,0 +1,68 @@
+** {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505;
+    color: #00ff41;
+    font-family: monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+    border: 2px solid #00ff41;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #00ff41;
+}
+
+h1 {
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+p {
+    margin: 20px 0;
+}
+
+.progress-box {
+    width: 100%;
+    height: 20px;
+    border: 1px solid #00ff41;
+    margin: 20px 0;
+}
+
+#progress {
+    width: 0%;
+    height: 100%;
+    background: #00ff41;
+    transition: width 0.2s;
+}
+
+button {
+    background: #00ff41;
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: white;
+}
+
+#reveal {
+    margin-top: 25px;
+    color: #ff3333;
+}
