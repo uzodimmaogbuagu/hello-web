@@ -7,11 +7,10 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
     <div class="container">
-        <h1>⚠️  SYSTEM SCANNER ⚠️</h1>
+        <h1>⚠️ SYSTEM SCANNER ⚠️</h1>
 
-        <P id="message">Welcome to the System scanner...</P>
+        <p id="message">Welcome to the System scanner...</p>
 
         <div class="progress-box">
             <div id="progress"></div>
@@ -19,13 +18,15 @@
 
         <h2 id="percentage">0%</h2>
 
-        <button id="starBtn"onclick="starscan()">
+        <button id="startBtn" onclick="startScan()">
             START SCAN
         </button>
 
-        <h2 id=""reveal></h2>
+        <h2 id="reveal"></h2>
 
-        <button id="restartBtn"onclick="location.reload()" hidden>PLAY AGAIN</button>
+        <button id="restartBtn" onclick="location.reload()" hidden>
+            PLAY AGAIN
+        </button>
     </div>
 
     <script src="script.js"></script>
